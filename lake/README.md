@@ -2,7 +2,6 @@
 
 ```
 nix run . -- cli -hf ggml-org/gemma-4-12B-it-GGUF:Q8_0 --reasoning on  --reasoning-effort max  
-warning: creating lock file "/Users/sam/github/ontouchstart/2026-12-09-nix-dune-cargo-lake/flake.lock": 
 
 
 Loading model...  
