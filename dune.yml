@@ -1,0 +1,7 @@
+services:
+  dune:
+    build: .
+    volumes:
+      - ./dune:/dune
+    working_dir: /dune
+

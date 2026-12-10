@@ -1,5 +1,4 @@
-dev:
-	nix develop
+all:	build
 
 hello:
 	nix develop --command bash -c 'mkdir -p hello/bin && \

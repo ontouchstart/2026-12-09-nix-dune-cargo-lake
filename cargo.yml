@@ -1,0 +1,9 @@
+services:
+  cargo:
+    build: .
+    volumes:
+      - ./cargo:/cargo
+    environment:
+      - CARGO_TARGET_DIR=/var/tmp/cargo-target
+    working_dir: /cargo
+

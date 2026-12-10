@@ -1,0 +1,7 @@
+services:
+  lake:
+    build: .
+    volumes:
+      - ./lake:/lake
+    working_dir: /lake
+
